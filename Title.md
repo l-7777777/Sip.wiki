@@ -4,3 +4,5 @@ The title element specifies the title of the window. It can contain any text. It
 ```
 <title>A window</title>
 ```
+## Attributes
+This element takes no attributes.
