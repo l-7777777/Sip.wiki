@@ -1,4 +1,4 @@
-> [Window](View)
+> [Window](Window)
 > > [Info](Info)
 > > > [Title](Title)
 > >
